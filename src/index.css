@@ -189,7 +189,7 @@ ul { list-style: none; }
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 35% 50%, rgba(0,0,0,0.75), rgba(0,0,0,0.2) 70%);
+    radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.75), rgba(0,0,0,0.2) 70%);
 }
 .hero-content {
   position: relative;
@@ -203,7 +203,10 @@ ul { list-style: none; }
   pointer-events: none;
 }
 .hero-content > * { pointer-events: auto; }
-.hero-text { max-width: 620px; }
+.hero-text {
+  max-width: 620px;
+  margin: 0 auto;
+}
 .hero-text .eyebrow { font-size: 0.65rem; }
 
 .hero-text h1 {
