@@ -1,7 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import FaultyTerminal from './FaultyTerminal.jsx';
 import SocialLinks from './SocialLinks.jsx';
-import ProjectTiles from './ProjectTiles.jsx';
 import { profile } from '../data.js';
 
 const MOBILE_QUERY = '(max-width: 640px)';
@@ -64,7 +63,6 @@ export default function Hero() {
           </ul>
           <SocialLinks />
         </div>
-        <ProjectTiles />
       </div>
     </section>
   );
