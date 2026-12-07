@@ -189,7 +189,7 @@ ul { list-style: none; }
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 35% 50%, rgba(0,0,0,0.75), rgba(0,0,0,0.2) 70%);
+    radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.75), rgba(0,0,0,0.2) 70%);
 }
 .hero-content {
   position: relative;
@@ -197,12 +197,13 @@ ul { list-style: none; }
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 6rem clamp(1rem, 4vw, 3rem) 4rem;
+  padding: 5rem clamp(1rem, 4vw, 3rem);
   display: grid;
+  justify-items: center;
   pointer-events: none;
 }
 .hero-content > * { pointer-events: auto; }
-.hero-text { max-width: 620px; }
+.hero-text { width: fit-content; max-width: 620px; }
 .hero-text .eyebrow { font-size: 0.65rem; }
 
 .hero-text h1 {
